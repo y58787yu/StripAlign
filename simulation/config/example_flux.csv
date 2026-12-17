@@ -1,0 +1,6 @@
+# Illustrative weights for a software check. These are synthetic values.
+lo_GeV_c,hi_GeV_c,positive_flux,negative_flux
+1,2,5,4
+2,4,3,2.5
+4,8,1,0.8
+8,16,0.3,0.2

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the version used in your analysis."
+title: "StripAlign"
+type: software
+authors:
+  - name: "StripAlign contributors"
+version: "1.0.0rc2"
+repository-code: "https://github.com/y58787yu/StripAlign"
+keywords:
+  - silicon microstrip detectors
+  - track reconstruction
+  - detector alignment
+  - particle tracking
